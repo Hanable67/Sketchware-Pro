@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.0](https://github.com/Sketchware-Pro/Sketchware-Pro/compare/v7.1.0...v7.2.0) (2026-12-30)
+
+
+### 🧩 Features
+
+* **i18n:** complete Persian and Turkish localization ([c53c07f](https://github.com/Sketchware-Pro/Sketchware-Pro/commit/c53c07f3d4204fc2c471f2146572458cde4fd7e2))
+
 ## v7.1.0 — Release Notes
 
 ### 🚀 Highlights
